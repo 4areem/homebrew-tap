@@ -1,8 +1,8 @@
 class EyesOpen < Formula
   desc "Keep a MacBook awake and online with the lid closed"
   homepage "https://github.com/4areem/eyes-open"
-  url "https://github.com/4areem/eyes-open/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "80d250217c2c2528f12d0b1877a00343522faa23a33b391deced6421e8b2ee36"
+  url "https://github.com/4areem/eyes-open/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "27912c9d71c0a1eb2a2f96c585aedfc387d318310464a989c48af9ea4cc8c468"
   license "MIT"
 
   depends_on :macos
@@ -20,7 +20,10 @@ class EyesOpen < Formula
         eyes-open --setup             phone hotspot to fall back to when offline
         eyes-open --wifi-permission   lets it see nearby Wi-Fi names
         eyes-open --sudo-fast         Touch ID instead of your password for sudo
+        eyes-open --low-power         Low Power Mode while the lid is shut
+        eyes-open --unlocked          screen stays unlocked 24/7 (default: idle lock)
       Then just run: eyes-open
+      Update later with: brew update && brew upgrade 4areem/tap/eyes-open
     EOS
   end
 
