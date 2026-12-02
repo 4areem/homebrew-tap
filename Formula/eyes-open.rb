@@ -1,8 +1,8 @@
 class EyesOpen < Formula
   desc "Keep a MacBook awake and online with the lid closed"
   homepage "https://github.com/4areem/eyes-open"
-  url "https://github.com/4areem/eyes-open/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "27912c9d71c0a1eb2a2f96c585aedfc387d318310464a989c48af9ea4cc8c468"
+  url "https://github.com/4areem/eyes-open/archive/refs/tags/v1.1.1.tar.gz"
+  sha256 "2d5f9a56cf1ff9d3e56f67d7e1ec0962d4761d2d54918d18579522032e319b1c"
   license "MIT"
 
   depends_on :macos
